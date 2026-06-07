@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Video ❤️</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background:pink;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            padding:20px;
+        }
+
+        video{
+            width:100%;
+            max-width:350px; /* Desktop size */
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,.3);
+        }
+
+        /* Tablet */
+        @media (max-width:768px){
+            video{
+                max-width:300px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width:480px){
+            video{
+                max-width:250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <video controls autoplay>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+</body>
+</html>
